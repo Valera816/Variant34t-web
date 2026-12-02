@@ -7,6 +7,7 @@
   <title> Снаряжение рядом · V34</title>
   </article>
   <link rel="stylesheet" href="style.css">
+  <div id="catalog-container"></div>
   <script src="catalog-page.js" defer></script>
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#96384C">
@@ -21,18 +22,19 @@
 <nav>
   <a href="index.html">Главная</a>
   <a href="form.html">выбрать прокат</a>
+  
 </nav>
 </header>
 <h2 id="catalog">Каталог снаряжения</h2>
 <p>
   
   <label for="search">Поиск по названию</label>
-  
-  
   <input id="search" type="search" placeholder="Введите часть названия">
 
 </p>
+
 <div id="catalog-list" class="products"></div>
+
 <p id="status" role="status"></p>
 
 </body>
