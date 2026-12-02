@@ -4,8 +4,10 @@ position: 1,
 name: "Рюкзак",
 specs: "30 литров 1 комплект",
 description: "Для вещей и короткого маршрута",
-image: "images/item1.png"
+image:  "images/item1.png"
+
     },
+  
     {
 
 position: 2,
@@ -19,10 +21,12 @@ image: "images/item2.png"
 position: 3,
 name: "Фонарь",
 specs: "Три режима 1 комплект",
-    description: "Свет для вечерней прогулки",
+description: "Свет для вечерней прогулки",
 image: "images/item3.png"
     }
 ];
+
+
 function filterByText(items, query) {
   const normalized = query.trim().toLowerCase();
   if (normalized === "") {
@@ -33,6 +37,7 @@ function filterByText(items, query) {
 
 const catalogList = document.querySelector("#catalog-list");
 const statusText = document.querySelector("#status");
+
 
 function renderCatalog(items) {
   catalogList.replaceChildren();
@@ -46,6 +51,7 @@ function renderCatalog(items) {
     const description = document.createElement("p");
     description.textContent = item.description;
     card.append(title, specs, description);
+     if (item.image) { const photo = document.createElement("img"); photo.src = item.image; photo.alt = item.name; card.append(photo); }
     catalogList.append(card);
 
     }
